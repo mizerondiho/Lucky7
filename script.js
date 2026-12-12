@@ -99,7 +99,9 @@
 
   /* ---------- phone ---------- */
   if (SITE.phone) {
-    const tel = "tel:" + SITE.phone.replace(/[^\d+]/g, "");
+    const tel = "tel:+1" + SITE.phone.replace(/\D/g, "").replace(/^1/, "");
+    const heroCall = $("#hero-call");
+    if (heroCall) heroCall.href = tel;
     [["#nav-phone", "#nav-phone span"], ["#contact-phone", "#contact-phone span"]].forEach(([a, s]) => {
       if ($(a)) $(a).href = tel;
       if ($(s)) $(s).textContent = SITE.phone;

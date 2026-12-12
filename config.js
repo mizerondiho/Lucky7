@@ -4,7 +4,7 @@ const SITE = {
   logoImage: "",
 
   theme: {
-    primary: "#1f5a43",
+    primary: "#005f6b",
     primaryDark: "#163d2e",
     primaryDeep: "#285f49",
     primaryBright: "#6f9274",
@@ -27,7 +27,7 @@ const SITE = {
     googleFontsUrl: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
   },
 
-  phone: "",
+  phone: "(780) 479-5033",
   address: ["8810–8820 122 Avenue NW", "Edmonton, Alberta  T5B 3S6"],
 
   hours: [
