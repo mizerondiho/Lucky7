@@ -1,74 +1,80 @@
 const SITE = {
-  name: "Kikit Convenience",
-  tagline: "Everyday essentials in Edmonton",
-  logoImage: "images/icon.jpg",
+  name: "Delton Grocery",
+  tagline: "Fresh groceries for the neighbourhood",
+  logoImage: "",
 
   theme: {
-    primary: "#e31b23",
-    primaryDark: "#a60f17",
-    primaryDeep: "#c5161f",
-    primaryBright: "#f43b43",
-    secondary: "#ffffff",
-    background: "#ffffff",
+    primary: "#1f5a43",
+    primaryDark: "#163d2e",
+    primaryDeep: "#285f49",
+    primaryBright: "#6f9274",
+    secondary: "#e5b84b",
+    background: "#f4f1e8",
     surface: "#ffffff",
-    text: "#161616",
-    muted: "#686868",
-    activePalette: "Kikit Red",
+    text: "#183129",
+    muted: "#66736d",
+    activePalette: "Market Green",
     palettes: [
-      { name: "Kikit Red", primary: "#e31b23", primaryDark: "#a60f17", primaryDeep: "#c5161f", primaryBright: "#f43b43", secondary: "#ffffff", background: "#ffffff", surface: "#ffffff", text: "#161616", muted: "#686868" },
-      { name: "Cherry", primary: "#b20e1b", primaryDark: "#740711", primaryDeep: "#940d18", primaryBright: "#d51f2c", secondary: "#fff5f5", background: "#fffafa", surface: "#ffffff", text: "#261214", muted: "#735b5d" },
-      { name: "Soft Rose", primary: "#cf4b56", primaryDark: "#8f2631", primaryDeep: "#b73a46", primaryBright: "#e97881", secondary: "#ffffff", background: "#fff8f8", surface: "#ffffff", text: "#35191c", muted: "#7a6062" }
+      { name: "Market Green", primary: "#1f5a43", primaryDark: "#163d2e", primaryDeep: "#285f49", primaryBright: "#6f9274", secondary: "#e5b84b", background: "#f4f1e8", surface: "#ffffff", text: "#183129", muted: "#66736d" },
+      { name: "Forest", primary: "#315d46", primaryDark: "#1f3b2e", primaryDeep: "#3d7158", primaryBright: "#89a18c", secondary: "#d9ad52", background: "#f3f4ed", surface: "#ffffff", text: "#1d3027", muted: "#69746d" },
+      { name: "Natural Plum", primary: "#68434d", primaryDark: "#45272f", primaryDeep: "#7a505b", primaryBright: "#a57a82", secondary: "#d9b86c", background: "#f7f3ef", surface: "#ffffff", text: "#34272a", muted: "#75686a" }
     ]
   },
 
   fonts: {
-    heading: "Archivo Black",
-    body: "DM Sans",
-    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap"
+    heading: "Fraunces",
+    body: "Manrope",
+    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
   },
 
   phone: "",
-  address: ["117 Avenue NW", "Edmonton, Alberta  T5G 0X9"],
+  address: ["8810–8820 122 Avenue NW", "Edmonton, Alberta  T5B 3S6"],
 
   hours: [
-    { days: "Monday – Sunday", time: "Call for today's hours" }
+    { days: "Monday", time: "8:30 AM – 7:30 PM" },
+    { days: "Tuesday", time: "8:30 AM – 7:30 PM" },
+    { days: "Wednesday", time: "8:30 AM – 7:30 PM" },
+    { days: "Thursday", time: "8:30 AM – 7:30 PM" },
+    { days: "Friday", time: "8:30 AM – 7:30 PM" },
+    { days: "Saturday", time: "9:00 AM – 7:30 PM" },
+    { days: "Sunday", time: "9:00 AM – 7:00 PM" }
   ],
 
   links: {
     skipTheDishes: "",
     doorDash: "",
-    maps: "https://maps.app.goo.gl/py9e2vQ2QM7N8KaF7"
+    maps: "https://maps.app.goo.gl/NVusx3a9VDzq7NCe8"
   },
-  mapEmbedUrl: "https://www.google.com/maps?q=53.5690887,-113.4956027&z=17&output=embed",
+  mapEmbedUrl: "https://www.google.com/maps?q=53.5768455,-113.4764173&z=17&output=embed",
 
   hero: {
-    eyebrow: "Your neighbourhood convenience store",
-    line1: "Everyday Needs.",
-    line2: "Easy to Find.",
-    text: "Snacks, drinks, household essentials and convenient everyday items in Edmonton.",
-    image: "images/hero-image.jpg"
+    eyebrow: "Fresh food close to home",
+    line1: "Good food.",
+    line2: "Good neighbours.",
+    text: "Fresh produce, pantry favourites and everyday groceries in Edmonton's Delton neighbourhood.",
+    image: "images/deltonProduce.jpg"
   },
 
   offers: {
-    eyebrow: "What we offer",
-    title: "Convenience for Every Day",
-    subtitle: "A practical stop for quick essentials, snacks and household needs.",
+    eyebrow: "Shop the market",
+    title: "Fresh choices for every table",
+    subtitle: "From seasonal produce to pantry staples, find useful everyday ingredients close to home.",
     items: [
-      { icon: "🥤", title: "Drinks & Snacks", text: "Cold drinks, chips and grab-and-go favourites.", image: "images/snacksAndDrinks.jpg" },
-      { icon: "🍫", title: "Candy & Treats", text: "Sweet treats and chocolates for every craving.", image: "images/candyAndTreats.jpg" },
-      { icon: "🧼", title: "Household Essentials", text: "Everyday basics for home, cleaning and personal care.", image: "images/houseHold.jpg" },
-      { icon: "🏧", title: "ATM", text: "Convenient cash access for your everyday needs.", image: "images/atm.jpg" }
+      { icon: "🥤", title: "Drinks & Beverages", text: "Cold drinks and everyday beverages for at home or on the go.", image: "images/deltonProduce.jpg" },
+      { icon: "🍫", title: "Snacks & Packaged Food", text: "Convenient snacks and packaged foods for quick cravings and meals.", image: "images/snacksAndEssentials.jpg" },
+      { icon: "🥫", title: "Pantry Essentials", text: "Canned goods and practical packaged staples for the cupboard.", image: "images/deltonVegetables.jpg" },
+      { icon: "🧻", title: "Convenience Essentials", text: "Tissues, household items and everyday necessities in one stop.", image: "images/deltonExterior.jpg" }
     ]
   },
 
   about: {
-    eyebrow: "About Kikit",
-    title: "Your Neighbourhood Convenience Stop",
+    eyebrow: "About Delton Grocery",
+    title: "A neighbourhood market built around good food",
     paragraphs: [
-      "Kikit Convenience is a local stop for quick snacks, drinks and useful everyday essentials in Edmonton.",
-      "Whether you need something for the kitchen, the household or the road, the goal is simple: make everyday errands faster and easier."
+      "Delton Grocery serves the Avenue District with everyday groceries, fresh choices and familiar neighbourhood service.",
+      "Visit 122 Avenue NW for produce, pantry essentials and practical groceries for busy households.",
     ],
-    image: "images/hero-image.jpg"
+    image: "images/deltonExterior.jpg"
   }
 };
 
