@@ -1,76 +1,74 @@
-/* =====================================================================
-   config.js  -  ALL editable content for the website lives here.
-   Change text, links, hours and image paths below. No other file needs
-   to be touched for everyday updates.
-
-   Images: put files in the /images folder and set the path, e.g.
-   image: "images/hero.jpg". Leave "" to show an empty placeholder box.
-   ===================================================================== */
 const SITE = {
-  name: "Lucky 7 Food Store",
-  tagline: "Downtown Edmonton convenience and everyday essentials",
-  logoImage: "images/icon.jpg",                                   // e.g. "images/logo.png"
+  name: "Elegance Goldsmith",
+  tagline: "Fine jewelry, goldsmithing and timeless craft",
+  logoImage: "",
 
   theme: {
-    primary: "#c40a1a",
-    primaryDark: "#c40a1a",
-    primaryDeep: "#c40a1a",
-    primaryBright: "#c40a1a",
-    secondary: "#2b2b2b",
-    background: "#f6f1ee",
+    primary: "#111111",
+    primaryDark: "#050505",
+    primaryDeep: "#1a1a1a",
+    primaryBright: "#333333",
+    secondary: "#cfcfcf",
+    background: "#f5f5f2",
     surface: "#ffffff",
-    text: "#3a0b0e",
-    muted: "#6d4f50"
+    text: "#111111",
+    muted: "#686868"
   },
 
-  phone: "(780) 425-8097",
-  address: ["1051 92 Street NW", "Edmonton, Alberta  T5H 0J5"],
+  fonts: {
+    heading: "Cormorant Garamond",
+    body: "Manrope",
+    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap"
+  },
+
+  phone: "",
+  address: ["10920 97 Street NW", "Edmonton, Alberta  T5H 2N2"],
 
   hours: [
-    { days: "Monday – Sunday", time: "Call for today's hours" },
+    { days: "Monday – Wednesday", time: "Closed" },
+    { days: "Thursday – Friday", time: "9:30 AM – 5:30 PM" },
+    { days: "Saturday", time: "Closed" },
+    { days: "Sunday", time: "9:30 AM – 5:30 PM" }
   ],
 
   links: {
     skipTheDishes: "",
     doorDash: "",
-    maps: "https://maps.app.goo.gl/YL8t8xPcdDUwHWTg9",
+    maps: "https://maps.app.goo.gl/aNnzvUFdg7rkothM8"
   },
-  // Optional: Google Maps "Embed a map" URL (the src="..." of the iframe code).
-  // Leave "" to show an empty map box.
-  mapEmbedUrl: "https://www.google.com/maps?q=53.551088,-113.4772681&z=17&output=embed",
+  mapEmbedUrl: "https://www.google.com/maps?q=53.555837,-113.491315&z=17&output=embed",
 
   hero: {
-    eyebrow: "Your downtown Edmonton convenience store",
-    line1: "Lucky 7.",
-    line2: "Everyday Essentials.",
-    text: "Snacks, drinks and everyday convenience items in the heart of Edmonton's downtown neighbourhood.",
-    image: "images/hero-image.jpg",                                     // chef + chicken photo, e.g. "images/hero.jpg"
+    eyebrow: "Edmonton Goldsmith",
+    line1: "Elegance",
+    line2: "in every detail.",
+    text: "Fine jewelry, thoughtful design and expert goldsmithing in downtown Edmonton.",
+    image: "images/ringrepair.avif"
   },
 
   offers: {
-    eyebrow: "What we offer",
-    title: "One Convenient Downtown Stop",
-    subtitle: "Quick essentials, snacks and household items for life in central Edmonton.",
+    eyebrow: "The collection",
+    title: "Made for moments",
+    subtitle: "Discover distinctive jewelry and personal service, guided by craftsmanship.",
     items: [
-      { icon: "💰", title: "ATM",       text: "Convenient on-site ATM access for quick cash withdrawals.",       image: "images/atm.jpg" },
-      { icon: "🛒", title: "Everyday Essentials",   text: "Convenience items for quick stops at home or on the go.",      image: "images/convenienceStore.jpg" },
-      { icon: "🧼", title: "Household Needs",       text: "Useful household basics and everyday personal necessities.",   image: "images/households.jpg" },
-      { icon: "🎟️", title: "Hair Products", text: "A friendly neighbourhood stop in Edmonton's downtown area.",  image: "images/hairproduct.jpg" },
-    ],
+      { icon: "01", title: "Fine Jewelry", text: "Elegant pieces selected for lasting beauty and everyday distinction.", image: "images/happycouple.jpg" },
+      { icon: "02", title: "Custom Design", text: "Create a personal piece shaped around your story and individual style.", image: "images/design.jpg" },
+      { icon: "03", title: "Goldsmithing", text: "Expert care, restoration and repair with close attention to every detail.", image: "images/ringrepair.avif" },
+      { icon: "04", title: "Special Requests", text: "Personal guidance for meaningful gifts and treasured occasions.", image: "images/imageGuy.jpg" }
+    ]
   },
 
   about: {
-    eyebrow: "About our store",
-    title: "Lucky 7 in Downtown Edmonton",
+    eyebrow: "About the atelier",
+    title: "A quieter approach to luxury",
     paragraphs: [
-      "Lucky 7 Food Store is a convenient downtown Edmonton shop for snacks, drinks and everyday essentials. Located on 92 Street NW in the Central Core, we make quick neighbourhood stops simple.",
-      "Whether you are heading to or from work, exploring the area or just need a few essentials, stop by Lucky 7 for friendly, practical convenience close to home.",
+      "Elegance Goldsmith brings fine jewelry and skilled craftsmanship together in Edmonton's Central Core.",
+      "From selecting a special piece to creating something entirely your own, every detail is handled with discretion, care and an enduring sense of elegance."
     ],
-    image: "images/hero-image.jpg",                                     // store interior photo
-  },
+    image: "images/ringrepair.avif"
+  }
 };
 
-// Apply the config theme before styles.css and the DOM are loaded.
 if (typeof document !== "undefined" && SITE.theme) {
   const theme = SITE.theme;
   const root = document.documentElement;

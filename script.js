@@ -10,11 +10,20 @@
   };
   const setText = (id, text) => { const n = document.getElementById(id); if (n) n.textContent = text; };
 
+  if (SITE.fonts) {
+    const fonts = $("#google-fonts");
+    if (fonts && SITE.fonts.googleFontsUrl) fonts.href = SITE.fonts.googleFontsUrl;
+    document.documentElement.style.setProperty("--font-heading", '"' + (SITE.fonts.heading || "serif") + '", serif');
+    document.documentElement.style.setProperty("--font-body", '"' + (SITE.fonts.body || "sans-serif") + '", sans-serif');
+  }
+
   // Puts an <img> inside a slot only when a path is given; otherwise the slot stays empty.
   function fillSlot(slot, path, alt) {
     if (!slot || !path) return;
     const img = el("img");
-    img.src = path;
+    img.src = path.startsWith("images/") || path.startsWith("/") || /^[a-z]+:/i.test(path)
+      ? path
+      : "images/" + path;
     img.alt = alt || "";
     img.loading = "lazy";
     slot.appendChild(img);
@@ -30,11 +39,18 @@
   fillSlot($("#brand-logo"), SITE.logoImage, SITE.name + " logo");
 
   /* ---------- phone ---------- */
-  const tel = "tel:" + SITE.phone.replace(/[^\d+]/g, "");
-  [["#nav-phone", "#nav-phone span"], ["#contact-phone", "#contact-phone span"]].forEach(([a, s]) => {
-    $(a).href = tel;
-    $(s).textContent = SITE.phone;
-  });
+  if (SITE.phone) {
+    const tel = "tel:" + SITE.phone.replace(/[^\d+]/g, "");
+    [["#nav-phone", "#nav-phone span"], ["#contact-phone", "#contact-phone span"]].forEach(([a, s]) => {
+      if ($(a)) $(a).href = tel;
+      if ($(s)) $(s).textContent = SITE.phone;
+    });
+  } else {
+    const navPhone = $("#nav-phone");
+    const contactPhone = $("#contact-phone");
+    if (navPhone) navPhone.hidden = true;
+    if (contactPhone) contactPhone.hidden = true;
+  }
 
   /* ---------- order + map links ---------- */
   $$("[data-order]").forEach(a => {
