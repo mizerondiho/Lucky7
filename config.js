@@ -1,71 +1,74 @@
 const SITE = {
-  name: "Elegance Goldsmith",
-  tagline: "Fine jewelry, goldsmithing and timeless craft",
-  logoImage: "",
+  name: "Kikit Convenience",
+  tagline: "Everyday essentials in Edmonton",
+  logoImage: "images/icon.jpg",
 
   theme: {
-    primary: "#111111",
-    primaryDark: "#050505",
-    primaryDeep: "#1a1a1a",
-    primaryBright: "#333333",
-    secondary: "#cfcfcf",
-    background: "#f5f5f2",
+    primary: "#e31b23",
+    primaryDark: "#a60f17",
+    primaryDeep: "#c5161f",
+    primaryBright: "#f43b43",
+    secondary: "#ffffff",
+    background: "#ffffff",
     surface: "#ffffff",
-    text: "#111111",
-    muted: "#686868"
+    text: "#161616",
+    muted: "#686868",
+    activePalette: "Kikit Red",
+    palettes: [
+      { name: "Kikit Red", primary: "#e31b23", primaryDark: "#a60f17", primaryDeep: "#c5161f", primaryBright: "#f43b43", secondary: "#ffffff", background: "#ffffff", surface: "#ffffff", text: "#161616", muted: "#686868" },
+      { name: "Cherry", primary: "#b20e1b", primaryDark: "#740711", primaryDeep: "#940d18", primaryBright: "#d51f2c", secondary: "#fff5f5", background: "#fffafa", surface: "#ffffff", text: "#261214", muted: "#735b5d" },
+      { name: "Soft Rose", primary: "#cf4b56", primaryDark: "#8f2631", primaryDeep: "#b73a46", primaryBright: "#e97881", secondary: "#ffffff", background: "#fff8f8", surface: "#ffffff", text: "#35191c", muted: "#7a6062" }
+    ]
   },
 
   fonts: {
-    heading: "Cormorant Garamond",
-    body: "Manrope",
-    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap"
+    heading: "Archivo Black",
+    body: "DM Sans",
+    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap"
   },
 
   phone: "",
-  address: ["10920 97 Street NW", "Edmonton, Alberta  T5H 2N2"],
+  address: ["117 Avenue NW", "Edmonton, Alberta  T5G 0X9"],
 
   hours: [
-    { days: "Monday – Wednesday", time: "Closed" },
-    { days: "Thursday – Friday", time: "9:30 AM – 5:30 PM" },
-    { days: "Saturday", time: "Closed" },
-    { days: "Sunday", time: "9:30 AM – 5:30 PM" }
+    { days: "Monday – Sunday", time: "Call for today's hours" }
   ],
 
   links: {
     skipTheDishes: "",
     doorDash: "",
-    maps: "https://maps.app.goo.gl/aNnzvUFdg7rkothM8"
+    maps: "https://maps.app.goo.gl/py9e2vQ2QM7N8KaF7"
   },
-  mapEmbedUrl: "https://www.google.com/maps?q=53.555837,-113.491315&z=17&output=embed",
+  mapEmbedUrl: "https://www.google.com/maps?q=53.5690887,-113.4956027&z=17&output=embed",
 
   hero: {
-    eyebrow: "Edmonton Goldsmith",
-    line1: "Elegance",
-    line2: "in every detail.",
-    text: "Fine jewelry, thoughtful design and expert goldsmithing in downtown Edmonton.",
-    image: "images/ringrepair.avif"
+    eyebrow: "Your neighbourhood convenience store",
+    line1: "Everyday Needs.",
+    line2: "Easy to Find.",
+    text: "Snacks, drinks, household essentials and convenient everyday items in Edmonton.",
+    image: "images/hero-image.jpg"
   },
 
   offers: {
-    eyebrow: "The collection",
-    title: "Made for moments",
-    subtitle: "Discover distinctive jewelry and personal service, guided by craftsmanship.",
+    eyebrow: "What we offer",
+    title: "Convenience for Every Day",
+    subtitle: "A practical stop for quick essentials, snacks and household needs.",
     items: [
-      { icon: "01", title: "Fine Jewelry", text: "Elegant pieces selected for lasting beauty and everyday distinction.", image: "images/happycouple.jpg" },
-      { icon: "02", title: "Custom Design", text: "Create a personal piece shaped around your story and individual style.", image: "images/design.jpg" },
-      { icon: "03", title: "Goldsmithing", text: "Expert care, restoration and repair with close attention to every detail.", image: "images/ringrepair.avif" },
-      { icon: "04", title: "Special Requests", text: "Personal guidance for meaningful gifts and treasured occasions.", image: "images/imageGuy.jpg" }
+      { icon: "🥤", title: "Drinks & Snacks", text: "Cold drinks, chips and grab-and-go favourites.", image: "images/snacksAndDrinks.jpg" },
+      { icon: "🍫", title: "Candy & Treats", text: "Sweet treats and chocolates for every craving.", image: "images/candyAndTreats.jpg" },
+      { icon: "🧼", title: "Household Essentials", text: "Everyday basics for home, cleaning and personal care.", image: "images/houseHold.jpg" },
+      { icon: "🏧", title: "ATM", text: "Convenient cash access for your everyday needs.", image: "images/atm.jpg" }
     ]
   },
 
   about: {
-    eyebrow: "About the atelier",
-    title: "A quieter approach to luxury",
+    eyebrow: "About Kikit",
+    title: "Your Neighbourhood Convenience Stop",
     paragraphs: [
-      "Elegance Goldsmith brings fine jewelry and skilled craftsmanship together in Edmonton's Central Core.",
-      "From selecting a special piece to creating something entirely your own, every detail is handled with discretion, care and an enduring sense of elegance."
+      "Kikit Convenience is a local stop for quick snacks, drinks and useful everyday essentials in Edmonton.",
+      "Whether you need something for the kitchen, the household or the road, the goal is simple: make everyday errands faster and easier."
     ],
-    image: "images/ringrepair.avif"
+    image: "images/hero-image.jpg"
   }
 };
 
